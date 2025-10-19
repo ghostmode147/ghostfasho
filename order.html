@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GHOST FASHO | Place Your Order</title>
+
+  <style>
+    /* 🔗 Navigation link hover styles */
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+      transition: color 0.3s ease, text-shadow 0.3s ease;
+    }
+
+    nav a:hover {
+      color: gold;
+      text-shadow: 0 0 10px gold;
+    }
+
+    nav img:hover {
+      opacity: 0.8;
+      transform: scale(1.05);
+      transition: all 0.3s ease;
+    }
+
+    /* 🧾 Form Styles */
+    form {
+      background-color: rgba(0, 0, 0, 0.7);
+      color: white;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px gold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 5px;
+      border: none;
+    }
+
+    input[type="submit"] {
+      background-color: gold;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: black;
+      color: gold;
+      border: 2px solid gold;
+      transform: scale(1.05);
+    }
+
+    label {
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body style="
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url('images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+">
+
+  <!-- Navigation -->
+  <nav style="
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+  ">
+    <a href="index.html">
+      <img src="images/logo.png" alt="Ghost Fasho Logo" style="height:50px; border-radius:10px;">
+    </a>
+
+    <div>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header style="text-align:center; padding:60px 20px; background-color: rgba(0,0,0,0.6);">
+    <h1>Place Your Order</h1>
+    <p>Fill out your details below and we’ll get your GHOST FASHO fit ready!</p>
+  </header>
+
+  <!-- Order Form -->
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="product">Product:</label>
+    <select id="product" name="product" required>
+      <option value="">-- Select an Item --</option>
+      <option value="tshirt">Ghost T-Shirt ($25)</option>
+      <option value="hoodie">Ghost Hoodie ($45)</option>
+      <option value="jacket">Ghost Jacket ($65)</option>
+    </select>
+
+    <label for="size">Size:</label>
+    <select id="size" name="size" required>
+      <option value="">-- Select Size --</option>
+      <option value="S">Small</option>
+      <option value="M">Medium</option>
+      <option value="L">Large</option>
+      <option value="XL">Extra Large</option>
+    </select>
+
+    <label for="address">Delivery Address:</label>
+    <textarea id="address" name="address" placeholder="Enter your address" rows="3" required></textarea>
+
+    <input type="submit" value="Submit Order">
+  </form>
+
+  <!-- Footer -->
+  <footer style="background-color: rgba(0,0,0,0.8); text-align:center; padding:10px;">
+    <p>&copy; 2025 GHOST FASHO. All rights reserved.</p>
+  </footer>
+</body>
+</html>
